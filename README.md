@@ -1,4 +1,4 @@
-# FastAPI + Envoy Sidecar Service Mesh Demo
+# FastAPI + Envoy Sidecar
 
 This project is a minimal local demo of two FastAPI microservices using Envoy sidecars.
 
